@@ -5,4 +5,3 @@ edition = "2024"
 
 [dependencies]
 core-graphics = "0.24"
-core-foundation = "0.10"
